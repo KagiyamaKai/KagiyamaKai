@@ -58,69 +58,6 @@
 <!-- Projects Section -->
 <div align="center">
   <h2><img src="https://raw.githubusercontent.com/KagiyamaKai/KagiyamaKai/main/assets/icons/rocket.svg" width="22" height="22" valign="middle" alt="Projects Icon"/> Featured Projects & Systems Architecture</h2>
-  
-  <table>
-    <tr>
-      <td align="center">
-        <a href="https://github.com/KagiyamaKai/pova5pro_hyperos_charge_bridge">
-          <img src="https://raw.githubusercontent.com/KagiyamaKai/KagiyamaKai/main/assets/projects/charging.jpg" width="250px" alt="POVA 5 Pro Charging Bridge"/><br/>
-          <b>POVA 5 Pro Charging Bridge</b>
-        </a>
-      </td>
-      <td align="center">
-        <a href="https://github.com/KagiyamaKai/LH8n_LightBelt_KSU_Module">
-          <img src="https://raw.githubusercontent.com/KagiyamaKai/KagiyamaKai/main/assets/projects/lightbelt.jpg" width="250px" alt="Tecno LH8n LightBelt Module"/><br/>
-          <b>Tecno LH8n LightBelt Controller</b>
-        </a>
-      </td>
-      <td align="center">
-        <a href="https://github.com/KagiyamaKai/MiuiHome_stack_enabler">
-          <img src="https://raw.githubusercontent.com/KagiyamaKai/KagiyamaKai/main/assets/projects/stack.jpg" width="250px" alt="HyperOS Launcher Stack Recents Enabler"/><br/>
-          <b>HyperOS Stack Recents Enabler</b>
-        </a>
-      </td>
-    </tr>
-    <tr>
-      <td align="center">
-        <a href="https://github.com/KagiyamaKai/E-commerce">
-          <img src="https://raw.githubusercontent.com/KagiyamaKai/KagiyamaKai/main/assets/projects/ecommerce.png" width="250px" alt="ShopHub Enterprise"/><br/>
-          <b>ShopHub Enterprise Platform</b>
-        </a>
-      </td>
-      <td align="center">
-        <a href="https://github.com/josephamasa-eng/Hotel-Project">
-          <img src="https://raw.githubusercontent.com/KagiyamaKai/KagiyamaKai/main/assets/projects/hotel.png" width="250px" alt="Fynn Boutique Hotel"/><br/>
-          <b>Fynn Boutique Hotel System</b>
-        </a>
-      </td>
-      <td align="center">
-        <a href="https://yakuzo.netlify.app/">
-          <img src="https://raw.githubusercontent.com/KagiyamaKai/KagiyamaKai/main/assets/projects/cup.png" width="250px" alt="Celestine University"/><br/>
-          <b>Celestine University (SRMS)</b>
-        </a>
-      </td>
-    </tr>
-    <tr>
-      <td align="center">
-        <a href="https://github.com/KagiyamaKai/recipely">
-          <img src="https://raw.githubusercontent.com/KagiyamaKai/KagiyamaKai/main/assets/projects/recipely.png" width="250px" alt="Recipely Mobile AI"/><br/>
-          <b>Recipely Mobile AI Platform</b>
-        </a>
-      </td>
-      <td align="center">
-        <a href="https://yakuzo.netlify.app/">
-          <img src="https://raw.githubusercontent.com/KagiyamaKai/KagiyamaKai/main/assets/projects/srms.png" width="250px" alt="NCST Student Record Management"/><br/>
-          <b>NCST Student Record Management (SRMS)</b>
-        </a>
-      </td>
-      <td align="center">
-        <a href="https://yakuzo.netlify.app/">
-          <img src="https://raw.githubusercontent.com/KagiyamaKai/KagiyamaKai/main/assets/projects/pisoos.png" width="250px" alt="PisoOS Terminal Platform"/><br/>
-          <b>PisoOS Hotspot & Terminal OS</b>
-        </a>
-      </td>
-    </tr>
-  </table>
 
   <h3>Latest Public Releases & Tools</h3>
 
@@ -158,6 +95,78 @@
       </td>
     </tr>
   </table>
+
+  <h3>More Featured Projects</h3>
+
+  <table>
+    <tr>
+      <td align="center">
+        <a href="https://github.com/KagiyamaKai/E-commerce">
+          <img src="https://raw.githubusercontent.com/KagiyamaKai/KagiyamaKai/main/assets/projects/ecommerce.png" width="380px" alt="ShopHub Enterprise"/><br/>
+          <b>ShopHub Enterprise Platform</b>
+        </a>
+      </td>
+      <td align="center">
+        <a href="https://github.com/josephamasa-eng/Hotel-Project">
+          <img src="https://raw.githubusercontent.com/KagiyamaKai/KagiyamaKai/main/assets/projects/hotel.png" width="380px" alt="Fynn Boutique Hotel"/><br/>
+          <b>Fynn Boutique Hotel System</b>
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+        <a href="https://github.com/KagiyamaKai/recipely">
+          <img src="https://raw.githubusercontent.com/KagiyamaKai/KagiyamaKai/main/assets/projects/recipely.png" width="380px" alt="Recipely Mobile AI"/><br/>
+          <b>Recipely Mobile AI Platform</b>
+        </a>
+      </td>
+      <td align="center">
+        <a href="https://yakuzo.netlify.app/">
+          <img src="https://raw.githubusercontent.com/KagiyamaKai/KagiyamaKai/main/assets/projects/pisoos.png" width="380px" alt="PisoOS Terminal Platform"/><br/>
+          <b>PisoOS Hotspot & Terminal OS</b>
+        </a>
+      </td>
+    </tr>
+  </table>
+
+  <!-- Hidden projects (kept here for easy restore):
+  <table>
+    <tr>
+      <td align="center">
+        <a href="https://github.com/KagiyamaKai/pova5pro_hyperos_charge_bridge">
+          <img src="https://raw.githubusercontent.com/KagiyamaKai/KagiyamaKai/main/assets/projects/charging.jpg" width="250px" alt="POVA 5 Pro Charging Bridge"/><br/>
+          <b>POVA 5 Pro Charging Bridge</b>
+        </a>
+      </td>
+      <td align="center">
+        <a href="https://github.com/KagiyamaKai/LH8n_LightBelt_KSU_Module">
+          <img src="https://raw.githubusercontent.com/KagiyamaKai/KagiyamaKai/main/assets/projects/lightbelt.jpg" width="250px" alt="Tecno LH8n LightBelt Module"/><br/>
+          <b>Tecno LH8n LightBelt Controller</b>
+        </a>
+      </td>
+      <td align="center">
+        <a href="https://github.com/KagiyamaKai/MiuiHome_stack_enabler">
+          <img src="https://raw.githubusercontent.com/KagiyamaKai/KagiyamaKai/main/assets/projects/stack.jpg" width="250px" alt="HyperOS Launcher Stack Recents Enabler"/><br/>
+          <b>HyperOS Stack Recents Enabler</b>
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+        <a href="https://yakuzo.netlify.app/">
+          <img src="https://raw.githubusercontent.com/KagiyamaKai/KagiyamaKai/main/assets/projects/cup.png" width="250px" alt="Celestine University"/><br/>
+          <b>Celestine University (SRMS)</b>
+        </a>
+      </td>
+      <td align="center">
+        <a href="https://yakuzo.netlify.app/">
+          <img src="https://raw.githubusercontent.com/KagiyamaKai/KagiyamaKai/main/assets/projects/srms.png" width="250px" alt="NCST Student Record Management"/><br/>
+          <b>NCST Student Record Management (SRMS)</b>
+        </a>
+      </td>
+    </tr>
+  </table>
+  -->
 </div>
 
 <br/>
