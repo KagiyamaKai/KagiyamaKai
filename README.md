@@ -135,7 +135,7 @@
       </td>
       <td align="center">
         <a href="https://github.com/KagiyamaKai/soeyi-rs">
-          <img src="https://raw.githubusercontent.com/KagiyamaKai/KagiyamaKai/main/assets/projects/soeyi-rs.png" width="380px" alt="soeyi-rs USB HID LED Display Controller"/><br/>
+          <img src="https://raw.githubusercontent.com/KagiyamaKai/KagiyamaKai/main/assets/projects/soeyi-rs.png?v=2" width="380px" alt="soeyi-rs USB HID LED Display Controller"/><br/>
           <b>soeyi-rs — Pure-Rust SOEYI HID Controller</b>
         </a><br/>
         <sub>Zero-Dependency Rust · Win32 Dark GUI · USB HID VID_5131:PID_2007</sub>
