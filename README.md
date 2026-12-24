@@ -121,6 +121,43 @@
       </td>
     </tr>
   </table>
+
+  <h3>Latest Public Releases & Tools</h3>
+
+  <table>
+    <tr>
+      <td align="center">
+        <a href="https://github.com/KagiyamaKai/NexLock">
+          <img src="https://raw.githubusercontent.com/KagiyamaKai/KagiyamaKai/main/assets/projects/nexlock.png" width="380px" alt="NEXLOCK Windows 11 App Locker"/><br/>
+          <b>NEXLOCK — Local-First Windows 11 App Locker</b>
+        </a><br/>
+        <sub>Rust · Tauri 2 · React · Argon2id · Windows Hello · TOTP MFA</sub>
+      </td>
+      <td align="center">
+        <a href="https://github.com/KagiyamaKai/soeyi-rs">
+          <img src="https://raw.githubusercontent.com/KagiyamaKai/KagiyamaKai/main/assets/projects/soeyi-rs.png" width="380px" alt="soeyi-rs USB HID LED Display Controller"/><br/>
+          <b>soeyi-rs — Pure-Rust SOEYI HID Controller</b>
+        </a><br/>
+        <sub>Zero-Dependency Rust · Win32 Dark GUI · USB HID VID_5131:PID_2007</sub>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+        <a href="https://github.com/KagiyamaKai/AgateTurboSuite">
+          <img src="https://raw.githubusercontent.com/KagiyamaKai/KagiyamaKai/main/assets/projects/agate-turbo.png" width="380px" alt="Agate Turbo Suite"/><br/>
+          <b>Agate Turbo Suite (Xiaomi 11T)</b>
+        </a><br/>
+        <sub>Java · Floating Game Turbo Sidebar · ProcessGuard · KernelSU-Next</sub>
+      </td>
+      <td align="center">
+        <a href="https://github.com/KagiyamaKai/lh8n_hyperos_stability_gaming">
+          <img src="https://raw.githubusercontent.com/KagiyamaKai/KagiyamaKai/main/assets/projects/lh8n-stability.png" width="380px" alt="LH8n HyperOS Stability & Gaming"/><br/>
+          <b>LH8n HyperOS Stability & Gaming Fixes</b>
+        </a><br/>
+        <sub>Shell · MT6833 · 15 ROM Bugs Fixed · ST21NFC Stack · SELinux Enforcing</sub>
+      </td>
+    </tr>
+  </table>
 </div>
 
 <br/>
